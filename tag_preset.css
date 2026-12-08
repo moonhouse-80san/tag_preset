@@ -1,0 +1,8 @@
+/* 태그 프리셋 애드온 */
+.tpa_box{margin:6px 0 0;padding:8px;border:1px solid #ddd;border-radius:4px;background:#fafafa;box-sizing:border-box}
+.tpa_list{display:flex;flex-wrap:wrap;gap:6px}
+.tpa_item{padding:4px 10px;border:1px solid #ccc;border-radius:14px;background:#fff;color:#444;font-size:13px;line-height:1.4;cursor:pointer}
+.tpa_item.on{border-color:#f97316;background:#f97316;color:#fff}
+.tpa_close{display:block;margin:8px 0 0 auto;padding:2px 10px;border:1px solid #ccc;border-radius:3px;background:#fff;color:#666;font-size:12px;cursor:pointer}
+.tpa_group+.tpa_group{margin-top:8px}
+.tpa_label{display:block;margin:0 0 4px;color:#888;font-size:12px}

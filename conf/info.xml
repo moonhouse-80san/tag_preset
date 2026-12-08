@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon version="0.2">
+  <title xml:lang="ko">태그 프리셋</title>
+  <title xml:lang="en">Tag Preset</title>
+  <description xml:lang="ko">글 작성 시 태그 입력칸을 클릭하면 등록해 둔 자주 쓰는 태그 목록이 열리고, 클릭해서 선택/해제할 수 있습니다. 적용할 게시판은 애드온 설정의 대상 모듈(mid) 지정으로 선택합니다.</description>
+  <description xml:lang="en">Opens a list of registered frequently used tags when the tag field is clicked in the write form, so tags can be toggled by click. Choose target boards with the addon's target module (mid) setting.</description>
+  <version>1.0.0</version>
+  <date>2026-12-08</date>
+  <author email_address="" link="https://moonhouse.co.kr">
+    <name xml:lang="ko">팔공산</name>
+    <name xml:lang="en">Palgongsan</name>
+  </author>
+  <extra_vars>
+    <var name="tag_preset" type="textarea">
+      <title xml:lang="ko">사이트 공통 태그</title>
+      <title xml:lang="en">Site-wide Tags</title>
+      <description xml:lang="ko">모든 대상 게시판에 공통으로 보여줄 태그를 쉼표(,) 또는 줄바꿈으로 구분해 등록합니다. 게시판별 태그는 스킨 설정(지원 스킨)에서 등록하면 함께 표시됩니다. 비워두면 동작하지 않습니다.</description>
+      <description xml:lang="en">Separate with commas or line breaks. Leave empty to disable.</description>
+    </var>
+  </extra_vars>
+</addon>
